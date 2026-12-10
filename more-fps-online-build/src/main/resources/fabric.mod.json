@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "morefps",
+  "version": "${version}",
+  "name": "More FPS Tracker",
+  "description": "Local tracker for player-head clicks with a reset key.",
+  "authors": ["ChatGPT"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.example.morefps.MoreFpsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
